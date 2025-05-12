@@ -14,14 +14,14 @@ Devs will validate those as soon as possible. If it seems too long, don't hesita
 - Click "Fetch origin"
 - Go on your profession's branch (GA, GD, Dev)
 - Click on "new branch"
-- Click on the name of your profession's branch (_see image 1 bellow_)
-- Type your branch name using the appropriate naming convention (_see above_)
+- Click on the name of your profession's branch ([see image 1](https://github.com/CoeurDeVilleEnLumiere/CoeurDeVilleEnLumiere/wiki/Github-Structure-and-How-to-use-It#each-person-works-on-his-own-branch))
+- Type your branch name using the appropriate naming convention ([see above](https://github.com/CoeurDeVilleEnLumiere/CoeurDeVilleEnLumiere/wiki/Github-Structure-and-How-to-use-It#each-person-works-on-his-own-branch))
 - Click on "Create branch"
 
 # How to create a pull request using GitHub desktop
-- Click on "Branch" (_see image 2 bellow_)
+- Click on "Branch" ([see image 2](https://github.com/CoeurDeVilleEnLumiere/CoeurDeVilleEnLumiere/wiki/Github-Structure-and-How-to-use-It#each-person-works-on-his-own-branch))
 - Click on "Create pull request" (It will open GitHub)
-- Set your profession's branch (GA, GD, Dev) as base (_see image 3 bellow_)
+- Set your profession's branch (GA, GD, Dev) as base ([see image 3](https://github.com/CoeurDeVilleEnLumiere/CoeurDeVilleEnLumiere/wiki/Github-Structure-and-How-to-use-It#each-person-works-on-his-own-branch))
 - Set your personal branch as compare, normally it is already good
 - Type the content of the pull request as title
 - Double check
