@@ -9,7 +9,7 @@ For the Devs, this is the same but with the prefix "Dev-". Example : Dev-Mathuri
 When you finish a task or wants to share your work with your team, create a pull request and ask the validations in the discord channel [pull-requests-demands](https://discord.com/channels/1368985295151824896/1371459059336740955).  
 Devs will validate those as soon as possible. If it seems too long, don't hesitate to tag us.
 
-# How to create a branch
+# How to create a branch using GitHub desktop
 - Clone the project
 - Click "Fetch origin"
 - Go on your profession's branch (GA, GD, Dev)
@@ -18,9 +18,9 @@ Devs will validate those as soon as possible. If it seems too long, don't hesita
 - Type your branch name using the appropriate naming convention (see above)
 - Click on "Create branch"
 
-# How to create a pull request
+# How to create a pull request using GitHub desktop
 - Click on "Branch"
-- Click on "Create pull request" (It will open Github)
+- Click on "Create pull request" (It will open GitHub)
 - Set your profession's branch (GA, GD, Dev) as base
 - Set your personal branch as compare
 - Type the content of the pull request as title
