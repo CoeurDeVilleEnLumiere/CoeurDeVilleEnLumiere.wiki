@@ -139,3 +139,13 @@
 | Tutorial Blueprint                     | TBP_     | N/A      | TBP_Example          |
 | Vector Curve                           | Curve_   | _Vector  | Curve_Example_Vector |
 | Widget Blueprint                       | WL_      | N/A      | WL_Example           |
+
+# Variables
+
+Use Upper CamelCase to name variables except for the following exceptions.
+
+| Type | Format | Comment |
+|------|--------|---------|
+| Boolean | bVariableName | Do not put "is" in the variable name |
+| Interface | IVariableName |  |
+| Object (Reference) | VariableNameRef |  |
