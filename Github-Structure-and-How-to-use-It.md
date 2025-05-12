@@ -15,13 +15,13 @@ Devs will validate those as soon as possible. If it seems too long, don't hesita
 - Go on your profession's branch (GA, GD, Dev)
 - Click on "new branch"
 - Click on the name of your profession's branch
-- Type your branch name using the appropriate naming convention (see above)
+- Type your branch name using the appropriate naming convention (_see above_)
 - Click on "Create branch"
 
 # How to create a pull request using GitHub desktop
-- Click on "Branch" (see image 1 bellow)
+- Click on "Branch" (_see image 1 bellow_)
 - Click on "Create pull request" (It will open GitHub)
-- Set your profession's branch (GA, GD, Dev) as base (see image 2 bellow)
+- Set your profession's branch (GA, GD, Dev) as base (_see image 2 bellow_)
 - Set your personal branch as compare
 - Type the content of the pull request as title
 - Double check
