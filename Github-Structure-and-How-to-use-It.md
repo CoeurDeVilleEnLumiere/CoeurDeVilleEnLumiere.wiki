@@ -31,7 +31,7 @@ Devs will validate those as soon as possible. If it seems too long, don't hesita
 - Merge your profession's branch (GA, GD, Dev) into yours at least once a day :
     - Go on your branch
     - Click on "Fetch origin"
-    - Click on "Choose a branch to merge into _YourBranchName_"
+    - Click on "Choose a branch to merge into _YourBranchName_" ([see image 4](https://github.com/CoeurDeVilleEnLumiere/CoeurDeVilleEnLumiere/wiki/Github-Structure-and-How-to-use-It/_edit#image-4))
     - Click on your profession's branch (GA, GD, Dev)
     - Click on "Create a merge commit"
     - Push on "Push"
@@ -43,3 +43,5 @@ Devs will validate those as soon as possible. If it seems too long, don't hesita
 ![image](https://github.com/user-attachments/assets/ff6c389a-99fc-46fa-bd46-f6cd9d17c422)
 ### Image 3
 ![image](https://github.com/user-attachments/assets/cad05bbf-2ee4-461b-b119-653049048691)
+### Image 4
+![image](https://github.com/user-attachments/assets/be265b10-a429-42ae-9889-c950da2f0e11)
