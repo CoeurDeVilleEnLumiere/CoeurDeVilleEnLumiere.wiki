@@ -14,31 +14,36 @@ Devs will validate those as soon as possible. If it seems too long, don't hesita
 - Click "Fetch origin"
 - Go on your profession's branch (GA, GD, Dev)
 - Click on "new branch"
-- Click on the name of your profession's branch
+- Click on the name of your profession's branch (_see image 1 bellow_)
 - Type your branch name using the appropriate naming convention (_see above_)
 - Click on "Create branch"
 
 # How to create a pull request using GitHub desktop
-- Click on "Branch" (_see image 1 bellow_)
+- Click on "Branch" (_see image 2 bellow_)
 - Click on "Create pull request" (It will open GitHub)
-- Set your profession's branch (GA, GD, Dev) as base (_see image 2 bellow_)
-- Set your personal branch as compare
+- Set your profession's branch (GA, GD, Dev) as base (_see image 3 bellow_)
+- Set your personal branch as compare, normally it is already good
 - Type the content of the pull request as title
 - Double check
 - Click on "Create pull request"
 
-# Prevent conflicts
+# Prevent conflicts / To Do every day
 - Merge your profession's branch (GA, GD, Dev) into yours at least once a day :
-    - Click on "Fetch origin"
     - Go on your branch
+    - Click on "Fetch origin"
     - Click on "Choose a branch to merge into _YourBranchName_"
     - Click on your profession's branch (GA, GD, Dev)
     - Click on "Create a merge commit"
+    - Push on "Push"
 - Be sure no one is working on a file before you modify it.
 \
 \
 \
 \
 \
+### Image 1
+![image](https://github.com/user-attachments/assets/647427ac-eade-4471-877d-eba63a01b66a)
+### Image 1
 ![image](https://github.com/user-attachments/assets/ff6c389a-99fc-46fa-bd46-f6cd9d17c422)
+### Image 1
 ![image](https://github.com/user-attachments/assets/cad05bbf-2ee4-461b-b119-653049048691)
