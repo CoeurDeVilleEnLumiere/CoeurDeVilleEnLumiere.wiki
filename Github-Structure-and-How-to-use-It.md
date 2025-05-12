@@ -19,9 +19,9 @@ Devs will validate those as soon as possible. If it seems too long, don't hesita
 - Click on "Create branch"
 
 # How to create a pull request using GitHub desktop
-- Click on "Branch"
+- Click on "Branch" (see image 1 bellow)
 - Click on "Create pull request" (It will open GitHub)
-- Set your profession's branch (GA, GD, Dev) as base
+- Set your profession's branch (GA, GD, Dev) as base (see image 2 bellow)
 - Set your personal branch as compare
 - Type the content of the pull request as title
 - Double check
@@ -35,10 +35,10 @@ Devs will validate those as soon as possible. If it seems too long, don't hesita
     - Click on your profession's branch (GA, GD, Dev)
     - Click on "Create a merge commit"
 - Be sure no one is working on a file before you modify it.
-  
-  
-  
-  
-  
+\
+\
+\
+\
+\
 ![image](https://github.com/user-attachments/assets/ff6c389a-99fc-46fa-bd46-f6cd9d17c422)
-![image](https://github.com/user-attachments/assets/cfb39e81-505e-406d-81a3-27b1b87d5e49)
+![image](https://github.com/user-attachments/assets/cad05bbf-2ee4-461b-b119-653049048691)
