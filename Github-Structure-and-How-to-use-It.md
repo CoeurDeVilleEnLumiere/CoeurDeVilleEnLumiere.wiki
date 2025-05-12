@@ -36,14 +36,10 @@ Devs will validate those as soon as possible. If it seems too long, don't hesita
     - Click on "Create a merge commit"
     - Push on "Push"
 - Be sure no one is working on a file before you modify it.
-\
-\
-\
-\
 
 ### Image 1
 ![image](https://github.com/user-attachments/assets/647427ac-eade-4471-877d-eba63a01b66a)
-### Image 1
+### Image 2
 ![image](https://github.com/user-attachments/assets/ff6c389a-99fc-46fa-bd46-f6cd9d17c422)
-### Image 1
+### Image 3
 ![image](https://github.com/user-attachments/assets/cad05bbf-2ee4-461b-b119-653049048691)
