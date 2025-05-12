@@ -40,7 +40,7 @@ Devs will validate those as soon as possible. If it seems too long, don't hesita
 \
 \
 \
-\
+
 ### Image 1
 ![image](https://github.com/user-attachments/assets/647427ac-eade-4471-877d-eba63a01b66a)
 ### Image 1
